@@ -1,0 +1,70 @@
+{
+  "name": "GSN Labs - Renewal Triage Demo",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json:{account:'Northstar Demo',days:25,adoption:42}},{json:{account:'Harbor Demo',days:55,adoption:78}},{json:{account:'Summit Demo',days:140,adoption:91}}];"
+      },
+      "id": "sample-data",
+      "name": "Synthetic Accounts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(({json:x})=>({json:{...x,priority:x.days<=30&&x.adoption<60?'urgent':x.days<=60||x.adoption<60?'review':'routine',action:x.days<=30&&x.adoption<60?'Schedule recovery and renewal alignment':x.days<=60||x.adoption<60?'Review account with champion':'Maintain regular cadence'}}));"
+      },
+      "id": "triage",
+      "name": "Prioritize Renewals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Synthetic Accounts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Synthetic Accounts": {
+      "main": [
+        [
+          {
+            "node": "Prioritize Renewals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
