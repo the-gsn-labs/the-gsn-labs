@@ -1,29 +1,37 @@
-# Gabriel Signes | GSN Labs
+![Gabriel Signes | GSN Labs](assets/banner.svg)
 
-**Customer Success · AI Adoption · Product Innovation**
+# Building better customer experiences with AI
 
-I'm a bilingual Customer Success professional based in San Diego, passionate about helping businesses adopt technology and turn ideas into practical solutions. I explore how AI can improve customer outcomes, simplify workflows and accelerate product development.
+I'm Gabriel, a bilingual Customer Success professional based in San Diego. I combine account management, customer enablement and commercial strategy with hands-on experimentation in AI-assisted product development.
 
-## Professional experience
+| Customer Success experience | Portfolio scale | Languages |
+| :---: | :---: | :---: |
+| ~6 years | 70+ accounts | English & Spanish |
 
-- Approximately six years of Customer Success experience.
-- Manage 70+ customer accounts across international markets.
-- Experience in onboarding, adoption, retention, expansion and executive stakeholder engagement.
-- English and Spanish bilingual.
+## Selected work
 
-## Projects
+| Project | Business problem | Status |
+| --- | --- | --- |
+| **[Customer Success Intelligence](dashboard.html)** | Prioritize accounts and identify adoption risks | Interactive rules-based prototype |
+| **[AI Enablement Toolkit](toolkit.md)** | Make reporting, training and meeting preparation more efficient | Reusable prompt workflows |
+| **[HISTORIA: Origins](projects/historia.md)** | Turn an ambitious product vision into an iterative playable experience | Independent project, in development |
 
-### HISTORIA: Origins
-An independent, AI-assisted historical RPG project exploring ancient civilizations. My focus is product direction, iterative prototyping, visual quality, testing and player experience. Source code remains private.
+[Explore the portfolio website](index.html) (download and open locally) · [Dashboard source](dashboard.html)
 
-### Customer Success Health Dashboard
-A portfolio prototype for account prioritization using synthetic customer data and transparent health scoring. [Project source](dashboard.html) · Download and open in a browser to explore the demo.
+## Customer Success in practice
 
-### AI Reporting & Enablement Toolkit
-Reusable prompt workflows for customer reviews, training and meeting preparation. [Toolkit](toolkit.md).
+- Manage a large international customer portfolio, balancing proactive engagement with risk-based prioritization.
+- Support onboarding, adoption, retention, expansion and stakeholder alignment.
+- Introduce practical AI workflows to colleagues to support reporting, training and customer communication.
+
+## How I build
+
+**Understand the problem → define success → prototype → validate → iterate.**
+
+My projects use AI-assisted development with human review. Portfolio examples use fictional data, not employer or customer records. The account health model is illustrative, not a validated churn prediction system.
 
 ## Tools and interests
 
-Salesforce · Customer analytics · ChatGPT · Claude · Workflow automation · AI-assisted product development
+Salesforce · Customer analytics · ChatGPT · Claude · Workflow automation · Product experimentation
 
-I believe the best technology starts with understanding the people who use it.
+*Technology is most valuable when it makes people's work easier.*
