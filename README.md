@@ -15,6 +15,8 @@ I'm Gabriel, a bilingual Customer Success professional based in San Diego. I com
 | **[Customer Success Intelligence](dashboard.html)** | Prioritize accounts and identify adoption risks | Interactive rules-based prototype |
 | **[AI Enablement Toolkit](toolkit.md)** | Make reporting, training and meeting preparation more efficient | Reusable prompt workflows |
 | **[QBR Studio](qbr.html)** | Turn account metrics into executive reviews | Interactive template-based prototype |
+| **[Customer Success Copilot](projects/copilot.md)** | Prepare evidence-based customer action plans | AI prompt workflow |
+| **[Automation Lab](projects/automation.md)** | Prioritize renewals automatically | Importable n8n workflow, untested |
 | **[HISTORIA: Origins](projects/historia.md)** | Turn an ambitious product vision into an iterative playable experience | Independent project, in development |
 
 [Explore the portfolio website](index.html) (download and open locally) · [Dashboard source](dashboard.html)
@@ -36,3 +38,7 @@ My projects use AI-assisted development with human review. Portfolio examples us
 Salesforce · Customer analytics · ChatGPT · Claude · Workflow automation · Product experimentation
 
 *Technology is most valuable when it makes people's work easier.*
+
+## Quality and transparency
+
+[Validation checklist and release status](projects/quality.md) · [Importable n8n demo](projects/renewal-triage.json)
