@@ -17,10 +17,10 @@ I'm a bilingual Customer Success professional based in San Diego, passionate abo
 An independent, AI-assisted historical RPG project exploring ancient civilizations. My focus is product direction, iterative prototyping, visual quality, testing and player experience. Source code remains private.
 
 ### Customer Success Health Dashboard
-A portfolio prototype for account prioritization using synthetic customer data and transparent health scoring. [Project source](dashboard.html) (planned companion file).
+A portfolio prototype for account prioritization using synthetic customer data and transparent health scoring. [Project source](dashboard.html) · Download and open in a browser to explore the demo.
 
 ### AI Reporting & Enablement Toolkit
-Reusable prompt workflows for customer reviews, training and meeting preparation. [Toolkit](toolkit.md) (planned companion file).
+Reusable prompt workflows for customer reviews, training and meeting preparation. [Toolkit](toolkit.md).
 
 ## Tools and interests
 
