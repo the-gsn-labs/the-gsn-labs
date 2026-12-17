@@ -14,6 +14,7 @@ I'm Gabriel, a bilingual Customer Success professional based in San Diego. I com
 | --- | --- | --- |
 | **[Customer Success Intelligence](dashboard.html)** | Prioritize accounts and identify adoption risks | Interactive rules-based prototype |
 | **[AI Enablement Toolkit](toolkit.md)** | Make reporting, training and meeting preparation more efficient | Reusable prompt workflows |
+| **[QBR Studio](qbr.html)** | Turn account metrics into executive reviews | Interactive template-based prototype |
 | **[HISTORIA: Origins](projects/historia.md)** | Turn an ambitious product vision into an iterative playable experience | Independent project, in development |
 
 [Explore the portfolio website](index.html) (download and open locally) · [Dashboard source](dashboard.html)
